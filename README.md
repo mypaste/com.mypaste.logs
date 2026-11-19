@@ -1,6 +1,6 @@
 # 日志
 
-MyPaste extension `com.mypaste.logs` (version `1.0.0`).
+MyPaste extension `com.mypaste.logs` (version `1.0.1`).
 
 本次运行的操作日志：查看、筛选、清空并切换 Info / Debug 记录级别。只有安装并启用这个扩展时宿主才记录；扩展停用后缓冲随即清空。
 
